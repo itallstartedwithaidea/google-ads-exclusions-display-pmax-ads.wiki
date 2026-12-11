@@ -26,7 +26,7 @@ Negative keywords silently blocking your **converting search terms**? That's the
 
 - **Reddit:** [r/ppc_](https://www.reddit.com/r/ppc_/) — share results, ask questions, request features
 - **AHMEEGO™ ecosystem:** [ahmeego.com](https://ahmeego.com) — Buddy (Google Ads AI agent for [web, iOS & Android](https://googleadsagent.ai)), free Google Ads auditor, google-ads-mcp server
-- **Follow the build:** [LinkedIn](https://www.linkedin.com/in/johnwilliamsseo/) · [Substack](https://ahmeego.substack.com)
+- **Follow the build:** [LinkedIn](https://www.linkedin.com/in/johnwilliamsseo/)
 
 ## About It All Started With A Idea LLC
 
